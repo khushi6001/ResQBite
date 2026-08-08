@@ -1,0 +1,25 @@
+body{
+    font-family: "popins",sans-serif;
+}
+.login-page{
+     min-height:100vh;
+    background:linear-gradient(135deg,#eef2ff,#f8f9ff,#ffffff);
+}
+.login-card{
+      background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+.logo{
+    width:85px;
+    height:85px;
+    background:linear-gradient(135deg,#5B4BFF,#7B61FF);
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    margin-bottom:20px;
+}

@@ -1,0 +1,78 @@
+.find-food-container {
+    padding: 50px 0;
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.find-heading {
+    text-align: center;
+    color: #198754;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.search-input {
+    height: 50px;
+    border-radius: 30px;
+    padding-left: 20px;
+    border: 1px solid #ccc;
+}
+
+.search-btn {
+    border-radius: 30px;
+    padding: 0 30px;
+    height: 50px;
+}
+
+.food-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,.15);
+}
+
+.food-image {
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-title {
+    color: #198754;
+    font-weight: bold;
+}
+
+.request-btn {
+    width: 100%;
+    border-radius: 25px;
+}
+
+.no-food {
+    text-align: center;
+    color: red;
+    font-size: 25px;
+    margin-top: 40px;
+}
+
+@media (max-width:768px){
+
+.search-box{
+    flex-direction:column;
+}
+
+.search-btn{
+    width:100%;
+}
+
+}

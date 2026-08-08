@@ -1,0 +1,180 @@
+/* .novo:hover{
+    font-weight: 800;
+} */
+ /* ===========================
+   NAVBAR
+=========================== */
+
+.custom-navbar {
+  background: #ffffff !important;
+  padding: 12px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.logo-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.logo-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.navbar-brand small {
+  font-size: 12px;
+  letter-spacing: .4px;
+}
+
+/* ===========================
+   MENU
+=========================== */
+
+.menu-link {
+  color: #222 !important;
+  font-weight: 600;
+  text-decoration: none;
+  position: relative;
+  transition: .3s;
+  padding: 8px 5px !important;
+}
+
+.menu-link:hover {
+  color: #198754 !important;
+}
+
+.menu-link::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  width: 0%;
+  height: 3px;
+  background: #198754;
+  border-radius: 20px;
+  transition: .3s;
+  transform: translateX(-50%);
+}
+
+.menu-link:hover::after {
+  width: 100%;
+}
+
+.active-menu {
+  color: #198754 !important;
+}
+
+.active-menu::after {
+  width: 100%;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn-success {
+  background: #198754;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+.btn-success:hover {
+  background: #157347;
+}
+
+.btn-outline-success {
+  padding: 10px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+.btn-outline-success:hover {
+  color: white;
+}
+
+/* ===========================
+   MODAL
+=========================== */
+
+.modal-content {
+  border-radius: 18px;
+  border: none;
+  overflow: hidden;
+}
+
+.modal-header {
+  border-bottom: none;
+}
+
+.modal-title {
+  font-size: 28px;
+}
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+  padding: 11px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: none;
+  border-color: #198754;
+}
+
+.switch-link {
+  color: #198754;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+.switch-link:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width: 992px) {
+
+  .navbar-collapse {
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .navbar-nav {
+    gap: 10px !important;
+  }
+
+  .d-flex.gap-3 {
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .logo-title {
+    font-size: 22px;
+  }
+
+  .logo-img {
+    width: 50px;
+    height: 50px;
+  }
+
+}
+
+@media (max-width:576px){
+
+  .btn-success,
+  .btn-outline-success{
+    width:100%;
+  }
+
+}
